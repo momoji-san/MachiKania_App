@@ -2,7 +2,7 @@
 
 MachiKaniaで国際宇宙ステーション（ISS）の現在位置を世界地図上に表示するプログラムです。
 
-<img width="450" height="350" alt="ISS_tracker" src="https://github.com/user-attachments/assets/bff01361-b953-4978-8083-2675c45b80f0" />
+<img width="450" height="320" alt="ISS_tracker" src="https://github.com/user-attachments/assets/bff01361-b953-4978-8083-2675c45b80f0" />
 
 ## 機能
 
